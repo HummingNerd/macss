@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "macss"
+version = "0.1.6"
+description = "High-performance ScreenCaptureKit wrapper for Apple Silicon"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy", "pyautogui"
+]
+
+[tool.setuptools]
+packages = ["macss"]
+
+[tool.setuptools.package-data]
+macss = ["libScreenCapture.dylib"]
